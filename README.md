@@ -2,7 +2,7 @@
 
 A hands-off, carbon-aware optimizer for GitLab CI/CD pipelines. Paste a `.gitlab-ci.yml`, add per-job telemetry, and an agent estimates the energy and carbon of one pipeline run, moves deferrable jobs into low-carbon windows (or regions), right-sizes over-provisioned runner tags, and writes the YAML patch plus a merge request report.
 
-Live demo: https://aariv.me/green-runner/
+Live demo: https://aariv.xyz/green-runner/
 
 ![GreenRunner after a region-shift run: the 24-hour carbon curves, the job moves and the merge request report](screenshots/01-hero.png)
 
